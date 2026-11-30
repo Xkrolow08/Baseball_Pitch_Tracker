@@ -39,6 +39,7 @@ Enter season year: 2026
 
 **Sample Output**
 Pitcher: Example Pitcher
+
 Season: 2026
 
 SEASON SUMMARY
