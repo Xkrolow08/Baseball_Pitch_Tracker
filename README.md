@@ -25,15 +25,9 @@ How it works:
 ## Setup Instructions
 
 1. Clone the repository:
-   ```bash
    git clone https://github.com/Xkrolow08/Baseball_Pitch_Tracker.git
-   ```
 2. Navigate into the project folder:
-   ```bash
    cd Baseball_Pitch_Tracker
-   ```
 3. Make sure Git Bash is installed.
 4. Run the program:
-   ```bash
    bash main.sh
-   ```
