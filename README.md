@@ -54,3 +54,7 @@ Highest pitch count: 103
 Rolling five-start average: 92.4 pitches
 
 The program also displays individual game pitch counts and the last five starts.
+
+**The Problem**
+
+MLB and baseball as a sport has shifted from mostly managerial feel to an analytical takeover. With analytics becoming increasingly prominent, players are looking at any way that they can get the best numbers possible, from spin rate, to ERA, to pitch count. There has been a lot of search into pitch counts in baseball, but there isn't a "right" way to use them correctly. Baseball Pitch Tracker is a first step into tackling this problem, as it takes pitch counts from specific games, season averages, season highs, and five-game-averages. This could be used in the future to determine if a pitcher is normally at a certain pitch count, but anytime they go over a certain amount above that average, they must take an extra rest day or be placed on the Injured List if it is affecting them too much. With analytics driving baseball, there is always something that can be done to become a better player and organization.
