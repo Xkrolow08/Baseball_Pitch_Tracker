@@ -16,9 +16,7 @@ done
 
 average=$(awk "BEGIN { printf \"%.1f\", $total / $number_of_starts }")
 
-echo ""
 echo "SEASON SUMMARY"
-echo "-----------------"
 echo "Total pitches: $total"
 echo "Average pitches per start: $average"
 echo "Highest pitch count: $highest"
