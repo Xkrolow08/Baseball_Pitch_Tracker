@@ -22,3 +22,20 @@ How it works:
 - [x] Display last five starts
 - [x] Allow users to search for another pitcher without restarting
 - [ ] Integrate live Baseball Savant data
+## Setup Instructions
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Xkrolow08/Baseball_Pitch_Tracker.git
+   ```
+2. Navigate into the project folder:
+   ```bash
+   cd Baseball_Pitch_Tracker
+   ```
+3. Make sure Git Bash is installed.
+4. Run the program:
+   ```bash
+   bash main.sh
+   ```
+
+No additional packages are required. The project uses Bash and AWK, which are available in Git Bash.
