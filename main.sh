@@ -1,14 +1,29 @@
 #!/bin/bash
-DATA_FILE="sample_data/sample_game_logs.txt"
+DATA_DIR="sample_data"
+    echo "Welcome to Baseball Pitch Tracker!"
+    echo ""
+    read -r -p "Enter pitcher name: " pitcher < /dev/tty
+    read -r -p "Enter season year: " season < /dev/tty
+    if [[ -z "$pitcher" ]]; then
+        echo "Error: Pitcher name cannot be empty."
+        exit 1
+    fi
 
-if [[ ! -f "$DATA_FILE" ]]; then
-    echo "Error: Sample data file not found."
-    exit 1
-fi
+    if [[ ! "$season" =~ ^[0-9]{4}$ ]]; then
+        echo "Error: Please enter a valid four-digit season."
+        exit 1
+    fi
 
-{
-    IFS= read -r pitcher
-    IFS= read -r season
+    pitcher_file=$(echo "$pitcher" | tr '[:upper:]' '[:lower:]' | tr ' ' '_')
+    DATA_FILE="$DATA_DIR/${pitcher_file}_${season}.txt"
+
+    if [[ ! -f "$DATA_FILE" ]]; then
+        echo "No sample data found for $pitcher in $season."
+        exit 1
+    fi
+    exec 3< "$DATA_FILE"
+    IFS= read -r data_pitcher <&3
+    IFS= read -r data_season <&3
     total=0
     highest=0
     number_of_starts=0
@@ -21,7 +36,7 @@ fi
     echo ""
     echo "GAME PITCH COUNTS"
     echo ""
-    while IFS=, read -r date opponent pitches || [[ -n "$date$opponent$pitches" ]]; do
+    while IFS=, read -r date opponent pitches <&3 || [[ -n "$date$opponent$pitches" ]]; do
 	pitches=${pitches%$'\r'}
         [[ -z "$pitches" ]] && continue
 
@@ -74,4 +89,3 @@ fi
     done
     echo ""
     echo "Rolling five-start average: $last_five_average pitches"
-} < "$DATA_FILE"
