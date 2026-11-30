@@ -31,3 +31,22 @@ How it works:
 3. Make sure Git Bash is installed.
 4. Run the program:
    bash main.sh
+## Sample Input and Output
+
+**Sample Input**
+Enter pitcher name: Example Pitcher
+Enter season year: 2026
+
+**Sample Output**
+Pitcher: Example Pitcher
+Season: 2026
+
+SEASON SUMMARY
+
+Total pitches: 655
+Average pitches per start: 93.6
+Highest pitch count: 103
+
+Rolling five-start average: 92.4 pitches
+
+The program also displays individual game pitch counts and the last five starts.
