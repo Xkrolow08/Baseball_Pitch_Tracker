@@ -5,3 +5,5 @@ Example Pitcher
 2026-04-15,Team C,87
 2026-04-20,Team D,95
 2026-04-25,Team E,88
+2026-04-30,Team F,89
+2026-05-01,Team G,103
