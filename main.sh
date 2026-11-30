@@ -1,5 +1,6 @@
 #!/bin/bash
 DATA_DIR="sample_data"
+while true; do
     echo "Welcome to Baseball Pitch Tracker!"
     echo ""
     read -r -p "Enter pitcher name: " pitcher < /dev/tty
@@ -89,3 +90,12 @@ DATA_DIR="sample_data"
     done
     echo ""
     echo "Rolling five-start average: $last_five_average pitches"
+    echo ""
+    read -r -p "Would you like to search for another pitcher? (y/n): " again < /dev/tty
+
+    if [[ "$again" != "y" && "$again" != "Y" ]]; then
+        echo "Thanks for using Baseball Pitch Tracker!"
+        break
+    fi
+    echo ""
+done
