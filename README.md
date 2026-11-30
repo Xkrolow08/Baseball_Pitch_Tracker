@@ -37,5 +37,3 @@ How it works:
    ```bash
    bash main.sh
    ```
-
-No additional packages are required. The project uses Bash and AWK, which are available in Git Bash.
