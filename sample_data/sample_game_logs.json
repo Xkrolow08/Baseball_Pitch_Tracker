@@ -1,0 +1,32 @@
+
+{
+  "pitcher": "Example Pitcher",
+  "season": 2025,
+  "games": [
+    {
+      "date": "2026-04-05",
+      "opponent": "Team A",
+      "pitches": 92
+    },
+    {
+      "date": "2026-04-10",
+      "opponent": "Team B",
+      "pitches": 101
+    },
+    {
+      "date": "2026-04-15",
+      "opponent": "Team C",
+      "pitches": 87
+    },
+    {
+      "date": "2026-04-20",
+      "opponent": "Team D",
+      "pitches": 95
+    },
+    {
+      "date": "2026-04-25",
+      "opponent": "Team E",
+      "pitches": 88
+    }
+  ]
+}
