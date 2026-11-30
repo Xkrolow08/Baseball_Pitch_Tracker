@@ -18,16 +18,15 @@ fi
     echo ""
     echo "GAME PITCH COUNTS"
     echo ""
-    while IFS=, read -r date opponent pitches; do
-
+    while IFS=, read -r date opponent pitches || [[ -n "$date$opponent$pitches" ]]; do
+	pitches=${pitches%$'\r'}
+	echo "Date= $date Opponent= $opponent Pitches= $pitches"
         [[ -z "$pitches" ]] && continue
 
         if [[ ! "$pitches" =~ ^[0-9]+$ ]]; then
             echo "Error: Invalid pitch count in data file."
             exit 1
         fi
-
-        echo "$date | $opponent | $pitches pitches"
 
         total=$((total + pitches))
         number_of_starts=$((number_of_starts + 1))
