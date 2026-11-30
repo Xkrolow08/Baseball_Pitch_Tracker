@@ -23,8 +23,7 @@ How it works:
 - [x] Allow users to search for another pitcher without restarting
 - [ ] Integrate live Baseball Savant data
 - [ ] Separate Balls and Strikes
-- [ ] Determine how many innings pitched
-- [ ] 
+- [ ] Determine how many innings pitched 
 - [ ] Determine Pitches per individual inning
 ## Setup Instructions
 
