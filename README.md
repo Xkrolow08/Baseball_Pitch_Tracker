@@ -22,6 +22,10 @@ How it works:
 - [x] Display last five starts
 - [x] Allow users to search for another pitcher without restarting
 - [ ] Integrate live Baseball Savant data
+- [ ] Separate Balls and Strikes
+- [ ] Determine how many innings pitched
+- [ ] 
+- [ ] Determine Pitches per individual inning
 ## Setup Instructions
 
 1. Clone the repository:
