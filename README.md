@@ -20,5 +20,5 @@ How it works:
 - [x] Calculate season totals and averages
 - [x] Display highest pitch count
 - [x] Display last five starts
-- [ ] Allow users to search for another pitcher without restarting
+- [x] Allow users to search for another pitcher without restarting
 - [ ] Integrate live Baseball Savant data
