@@ -10,3 +10,15 @@ How it works:
 6. view average pitches per start
 7. view last 5 starts (if current)
 8. allow to either search for another season, pitcher, or exit
+## Technology Stack
+- Bash: Main programming language
+- Text files: Stores sample pitcher data
+- GitHub: Project version control
+## Roadmap
+- [x] Search for a pitcher and season
+- [x] Display individual game pitch counts
+- [x] Calculate season totals and averages
+- [x] Display highest pitch count
+- [x] Display last five starts
+- [ ] Allow users to search for another pitcher without restarting
+- [ ] Integrate live Baseball Savant data
