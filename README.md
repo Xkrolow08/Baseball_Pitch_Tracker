@@ -34,7 +34,9 @@ How it works:
 ## Sample Input and Output
 
 **Sample Input**
+
 Enter pitcher name: Example Pitcher
+
 Enter season year: 2026
 
 **Sample Output**
